@@ -9,7 +9,7 @@ Attotree
     :target: https://pypi.org/project/attotree/
 .. |bioconda-badge| image:: https://anaconda.org/bioconda/attotree/badges/version.svg
     :target: https://bioconda.github.io/recipes/attotree/README.html
-.. |zenodo-badge| image:: https://zenodo.org/badge/DOI/110.5281/zenodo.10945896.svg
+.. |zenodo-badge| image:: https://zenodo.org/badge/DOI/10.5281/zenodo.10945896.svg
     :target: https://doi.org/10.5281/zenodo.10945896
 .. |ci-tests-badge| image:: https://github.com/karel-brinda/attotree/actions/workflows/ci.yml/badge.svg
     :target: https://github.com/karel-brinda/attotree/actions/
@@ -92,6 +92,31 @@ Command-line parameters
       -D          debugging (don't remove tmp dir)
       -V          verbose output
 
+Citation
+--------
+
+Attotree was developed for and used in the following paper:
+
+    K. Břinda, L. Lima, S. Pignotti, N. Quinones-Olvera, K. Salikhov, R. Chikhi, G. Kucherov, Z. Iqbal, and M. Baym.
+    **Efficient and robust search of microbial genomes via phylogenetic compression.**
+    *Nature Methods* 22, 692–697 (2025). https://doi.org/10.1038/s41592-025-02625-2
+
+.. code-block:: bibtex
+
+    @article {PhylogeneticCompression,
+       author  = {Karel B{\v r}inda and Leandro Lima and Simone Pignotti
+                  and Natalia Quinones-Olvera and Kamil Salikhov and Rayan Chikhi
+                  and Gregory Kucherov and Zamin Iqbal and Michael Baym},
+       title   = {Efficient and robust search of microbial genomes via phylogenetic compression},
+       journal = {Nature Methods},
+       volume  = {22},
+       pages   = {692--697},
+       year    = {2025},
+       doi     = {10.1038/s41592-025-02625-2},
+       url     = {https://www.nature.com/articles/s41592-025-02625-2}
+    }
+
+
 Issues
 ------
 
@@ -107,7 +132,7 @@ See `Releases <https://github.com/karel-brinda/attotree/releases>`_.
 Licence
 -------
 
-`MIT <https://github.com/karel-brinda/attotree/blob/master/LICENSE.txt>`_
+`MIT <https://github.com/karel-brinda/attotree/blob/main/LICENSE.txt>`_
 
 
 Authors
